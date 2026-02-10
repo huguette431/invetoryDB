@@ -1,0 +1,9 @@
+node_modules/
+.env
+
+    res.json({
+      message: "Login successful",
+      token
+    });
+  });
+});
